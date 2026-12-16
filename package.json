@@ -1,0 +1,10 @@
+{
+  "name": "ascii-rose",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A rose that opens over black water and bleeds, in your terminal",
+  "bin": "rose.js",
+  "scripts": { "start": "node rose.js", "video": "node video.js" },
+  "engines": { "node": ">=18" },
+  "license": "MIT"
+}
